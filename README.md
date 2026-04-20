@@ -1,2 +1,7 @@
-# demo-the-coffee-store
-Demo web para The Coffee Store — diseñada por eterlab.
+# The Coffee Store
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
